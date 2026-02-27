@@ -1,0 +1,32 @@
+.botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.botones button {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.botones button:hover {
+  background: #1d4ed8;
+}
+canvas {
+  margin-top: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+}

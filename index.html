@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeuroMath ULTRA</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.8.0/math.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+<h1>NeuroMath ULTRA</h1>
+
+<div class="modo">
+<button onclick="cambiarModo()">Modo: <span id="modoTexto">Radianes</span></button>
+</div>
+
+<input type="text" id="operacion">
+
+<div class="botones">
+<button onclick="agregar('7')">7</button>
+<button onclick="agregar('8')">8</button>
+<button onclick="agregar('9')">9</button>
+<button onclick="agregar('/')">÷</button>
+
+<button onclick="agregar('4')">4</button>
+<button onclick="agregar('5')">5</button>
+<button onclick="agregar('6')">6</button>
+<button onclick="agregar('*')">×</button>
+
+<button onclick="agregar('1')">1</button>
+<button onclick="agregar('2')">2</button>
+<button onclick="agregar('3')">3</button>
+<button onclick="agregar('-')">−</button>
+
+<button onclick="agregar('0')">0</button>
+<button onclick="agregar('.')">.</button>
+<button onclick="agregar('+')">+</button>
+<button onclick="calcular()">=</button>
+
+<button onclick="agregar('(')">(</button>
+<button onclick="agregar(')')">)</button>
+<button onclick="agregar('sqrt(')">√</button>
+<button onclick="agregar('^')">^</button>
+
+<button onclick="agregar('sin(')">sin</button>
+<button onclick="agregar('cos(')">cos</button>
+<button onclick="agregar('tan(')">tan</button>
+<button onclick="agregar('log(')">log</button>
+
+<button onclick="borrar()">C</button>
+<button onclick="borrarUno()">⌫</button>
+<button onclick="graficar()">Graficar</button>
+</div>
+
+<div id="resultado"></div>
+
+<h3>Historial</h3>
+<ul id="historial"></ul>
+
+<canvas id="grafica"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
